@@ -51,7 +51,7 @@ const Footer = () => {
                 </svg>
               </div>
               <span className="font-['Bebas_Neue'] text-2xl tracking-[0.15em] text-white">
-                AUTO<span className="text-[#e8471a]">FORGE</span>
+                TORQUE<span className="text-[#e8471a]">GARAGE</span>
               </span>
             </div>
             <p className="text-white/40 text-sm leading-relaxed mb-6 max-w-xs">
@@ -153,7 +153,7 @@ const Footer = () => {
                   href="mailto:info@autoforge.pk"
                   className="text-white/40 text-sm hover:text-white/70 transition-colors"
                 >
-                  info@autoforge.pk
+                  info@torquegarage.pk
                 </a>
               </li>
             </ul>

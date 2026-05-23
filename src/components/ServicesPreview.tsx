@@ -111,9 +111,7 @@ const ServicesPreview = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-12 text-center"
         >
-          <button className="px-10 py-4 border border-white/15 text-white/70 hover:text-white hover:border-[#e8471a]/50 text-sm tracking-[0.1em] uppercase font-semibold transition-all duration-300">
-            View All Services
-          </button>
+          
         </motion.div>
       </div>
     </section>
