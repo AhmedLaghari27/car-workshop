@@ -44,7 +44,7 @@ const Navbar = () => {
               </svg>
             </div>
             <span className="font-['Bebas_Neue'] text-2xl tracking-[0.15em] text-white">
-              TORQUE<span className="text-[#e8471a]">GARAGE</span>
+              AUTO<span className="text-[#e8471a]">FORGE</span>
             </span>
           </Link>
 

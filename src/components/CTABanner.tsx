@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 import { PhoneCall, ArrowRight } from "lucide-react";
-import heroBg from "../assets/images/hero-bg.jpg";
+import hero2 from "../assets/images/hero2.jpg";
 
 const CTABanner = () => {
   return (
     <section className="relative py-32 overflow-hidden">
       {/* BG */}
       <div className="absolute inset-0 z-0">
-        <img src={heroBg} alt="" className="w-full h-full object-cover" />
+        <img src={hero2} alt="" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-[#0a0a0a]/80" />
       </div>
       <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#e8471a]/50 to-transparent z-10" />

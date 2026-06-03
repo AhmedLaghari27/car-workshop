@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
-import heroBg from "../assets/images/hero-bg.jpg";
+import hero2 from "../assets/images/hero2.jpg";
 
 const AboutHero = () => {
   return (
     <section className="relative h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">
       {/* BG */}
       <div className="absolute inset-0">
-        <img src={heroBg} alt="" className="w-full h-full object-cover" />
+        <img src={hero2} alt="" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0a]/70 via-[#0a0a0a]/60 to-[#0a0a0a]" />
       </div>
 
